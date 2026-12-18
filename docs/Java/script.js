@@ -5,6 +5,10 @@
 */
 const PHOTO_LIST = [
 
+  {src:"images/FarEast_I_thumb.webp", full:"images/FarEast_I.webp", title:"Far East I", category:"Ketchs", location:"l18xh20", alt:"Far East I" },
+  {src:"images/FarEast_II_thumb.webp", full:"images/FarEast_II.webp", title:"Far East II", category:"Ketchs", location:"l18xh20", alt:"Far East II" },
+
+  
   {src:"images/capelight_thumb.webp", full:"images/capelight.webp", title:"Cape Light", category:"Sloops", location:"l18xh20", alt:"Cape Light" },
   {src:"images/approachingsails_thumb.webp", full:"images/approachingsails.webp", title:"Approaching Sails", category:"Sloops", location:"l20xh22", alt:"Mist and Waves" },
   {src:"images/perfectday_thumb.webp", full:"images/perfectday.webp", title:"Perfect Day", category:"Sloops", location:"l18xh20", alt:"Perfect day to sail" },
