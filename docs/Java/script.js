@@ -4,16 +4,12 @@
   Use matching image proportions if you want to minimize cropping in the uniform 4:3 grid.
 */
 const PHOTO_LIST = [
-
-  {src:"images/FarEast_I_thumb.webp", full:"images/FarEast_I.webp", title:"Far East I", category:"Ketchs", location:"l18xh20", alt:"Far East I" },
-  {src:"images/FarEast_II_thumb.webp", full:"images/FarEast_II.webp", title:"Far East II", category:"Ketchs", location:"l18xh20", alt:"Far East II" },
-
   
   {src:"images/capelight_thumb.webp", full:"images/capelight.webp", title:"Cape Light", category:"Sloops", location:"l18xh20", alt:"Cape Light" },
   {src:"images/approachingsails_thumb.webp", full:"images/approachingsails.webp", title:"Approaching Sails", category:"Sloops", location:"l20xh22", alt:"Mist and Waves" },
   {src:"images/perfectday_thumb.webp", full:"images/perfectday.webp", title:"Perfect Day", category:"Sloops", location:"l18xh20", alt:"Perfect day to sail" },
   {src:"images/racingsails_thumb.webp", full:"images/racingsails.webp", title:"Racing Sails", category:"Schooners", location:"l20xh24", alt:"Racing to the horizon" },
-  
+  {src:"images/FarEast_II_thumb.webp", full:"images/FarEast_II.webp", title:"Far East II", category:"Ketchs", location:"l18xh20", alt:"Far East II" },
   {src:"images/ThreeFish_thumb.webp", full:"images/ThreeFish.webp", title:"Three Fish", category:"Sloops", location:"l18xh20", alt:"Three Fish" },
   {src:"images/safeharbor_thumb.webp", full:"images/safeharbor.webp", title:"Sails at rest", category:"Sloops", location:"l18xh20 ", alt:"Ships at rest" },
   {src:"images/squaredrigged_thumb.webp", full:"images/squaredrigged.webp", title:"Square Rigged", category:"Sloops", location:"l18xh20 ", alt:"Old quare rigged ship" },
@@ -23,6 +19,7 @@ const PHOTO_LIST = [
   {src:"images/beachcruiseI_thumb.webp", full:"images/beachcruiseI.webp", title:"Beach Cruise", category:"Sloops", location:"l18xh20", alt:"Cruise along the shore" },
   {src:"images/beachcruiseII_thumb.webp", full:"images/beachcruiseII.webp", title:"Beach Cruise II", category:"Schooners", location:"l20xh24 ", alt:"Cruise along the shore" },
   {src:"images/BigFlowers2_thumb.webp", full:"images/BigFlowers2.webp", title:"Big Flowers II", category:"Schooners", location:"l18xh20", alt:"Big Flowers II" },
+  {src:"images/FarEast_I_thumb.webp", full:"images/FarEast_I.webp", title:"Far East I", category:"Ketchs", location:"l18xh20", alt:"Far East I" },
   
   {src:"images/seasquall_IIbig_thumb.webp", full:"images/seasquall_IIbig.webp", title:"Sea Squall", category:"Sloops", location:"l18xh20", alt:"Storm at Sea" },
   {src:"images/seastorm_thumb.webp", full:"images/seastorm.webp", title:"Sea Storm", category:"Sloops", location:"l18xh20", alt:"Rough Weather" },
