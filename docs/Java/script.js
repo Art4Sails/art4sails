@@ -6,30 +6,34 @@
 const PHOTO_LIST = [
 
   
+  {src:"images/CabanaBeach_thumb.webp", full:"images/CabanaBeach.webp", title:"Cabana Beach", category:"Sloops", location:"l18xh20 ", alt:"Cabana Beach" },
+  {src:"images/FlamingoBay_thumb.webp", full:"images/FlamingoBay.webp", title:"Flamingo Bay", category:"Sloops", location:"l18xh20", alt:"Flamingo Bay" },
+  {src:"images/Manhattan_thumb.webp", full:"images/Manhattan.webp", title:"Manhattan", category:"Schooners", location:"l121xh20", alt:"Manhattan" },
+  
+  
   {src:"images/Umbrella_I_thumb.webp", full:"images/Umbrella_I.webp", title:"Umbrella_I", category:"Sloops", location:"l18xh20", alt:"Umbrella_I" },
   {src:"images/BlueChairs_thumb.webp", full:"images/BlueChairs.webp", title:"BlueChairs", category:"Schooners", location:"l121xh20", alt:"BlueChairs" },
- 
-
-  
   {src:"images/capelight_thumb.webp", full:"images/capelight.webp", title:"Cape Light", category:"Sloops", location:"l18xh20", alt:"Cape Light" },
   {src:"images/approachingsails_thumb.webp", full:"images/approachingsails.webp", title:"Approaching Sails", category:"Sloops", location:"l20xh22", alt:"Mist and Waves" },
-  {src:"images/perfectday_thumb.webp", full:"images/perfectday.webp", title:"Perfect Day", category:"Sloops", location:"l18xh20", alt:"Perfect day to sail" },
-  {src:"images/racingsails_thumb.webp", full:"images/racingsails.webp", title:"Racing Sails", category:"Schooners", location:"l20xh24", alt:"Racing to the horizon" },
   
+  
+  {src:"images/perfectday_thumb.webp", full:"images/perfectday.webp", title:"Perfect Day", category:"Sloops", location:"l18xh20", alt:"Perfect day to sail" },
+  {src:"images/racingsails_thumb.webp", full:"images/racingsails.webp", title:"Racing Sails", category:"Schooners", location:"l20xh24", alt:"Racing to the horizon" }, 
   {src:"images/ThreeFish_thumb.webp", full:"images/ThreeFish.webp", title:"Three Fish", category:"Sloops", location:"l18xh20", alt:"Three Fish" },
   {src:"images/safeharbor_thumb.webp", full:"images/safeharbor.webp", title:"Sails at rest", category:"Sloops", location:"l18xh20 ", alt:"Ships at rest" },
+  
   {src:"images/squaredrigged_thumb.webp", full:"images/squaredrigged.webp", title:"Square Rigged", category:"Sloops", location:"l18xh20 ", alt:"Old quare rigged ship" },
   {src:"images/SettingSail_I_thumb.webp", full:"images/SettingSail_I.webp", title:"SettingSal I", category:"Sloops", location:"l18xh20", alt:"SettingSail I" },
   
   {src:"images/gaffrigged_thumb.webp", full:"images/gaffrigged.webp", title:"Gaff Rigged", category:"Sloops", location:"l18xh20", alt:"Old gaff rigged ship" },
-  {src:"images/FarEast_II_thumb.webp", full:"images/FarEast_II.webp", title:"Far East II", category:"Sloops", location:"l18xh20", alt:"Far East II" },
+  {src:"images/FarEast_II_thumb.webp", full:"images/FarEast_II.webp", title:"Far East II", category:"Ketchs", location:"l18xh20", alt:"Far East II" },
   {src:"images/fadeingsun_thumb.webp", full:"images/fadeingsun.webp", title:"Fading Sun", category:"Schooners", location:"l20xh24", alt:"Sun goes down after day on the water" },
   {src:"images/beachcruiseI_thumb.webp", full:"images/beachcruiseI.webp", title:"Beach Cruise", category:"Sloops", location:"l18xh20", alt:"Cruise along the shore" },
   
   {src:"images/beachcruiseII_thumb.webp", full:"images/beachcruiseII.webp", title:"Beach Cruise II", category:"Schooners", location:"l20xh24 ", alt:"Cruise along the shore" },
   {src:"images/BigFlowers2_thumb.webp", full:"images/BigFlowers2.webp", title:"Big Flowers II", category:"Schooners", location:"l18xh20", alt:"Big Flowers II" },
    {src:"images/SettingSail_II_thumb.webp", full:"images/SettingSail_II.webp", title:"SettingSail II", category:"Sloops", location:"l18xh20", alt:"SettingSail II" },
-  {src:"images/FarEast_I_thumb.webp", full:"images/FarEast_I.webp", title:"Far East I", category:"Sloops", location:"l18xh20", alt:"Far East I" },
+  {src:"images/FarEast_I_thumb.webp", full:"images/FarEast_I.webp", title:"Far East I", category:"Ketchs", location:"l18xh20", alt:"Far East I" },
   
   {src:"images/seasquall_IIbig_thumb.webp", full:"images/seasquall_IIbig.webp", title:"Sea Squall", category:"Sloops", location:"l18xh20", alt:"Storm at Sea" },
   {src:"images/seastorm_thumb.webp", full:"images/seastorm.webp", title:"Sea Storm", category:"Sloops", location:"l18xh20", alt:"Rough Weather" },
@@ -49,7 +53,7 @@ const PHOTO_LIST = [
   {src:"images/FlowerPot2_thumb.webp", full:"images/FlowerPot2.webp", title:"Flower Pot II", category:"Schooners", location:"l20xh24 ", alt:"Flower Pot II" }, 
   {src:"images/FogBank_II_thumb.webp", full:"images/FogBank_II.webp", title:"Fog Bank II", category:"Sloops", location:"l18xh20", alt:"Fog Bank II" },
   {src:"images/FogBank_III_thumb.webp", full:"images/FogBank_III.webp", title:"FogBank III", category:"Sloops", location:"l18xh20", alt:"FogBank III" },
-  {src:"images/Bouquet_I_thumb.webp", full:"images/Bouquet_I.webp", title:"Bouquet I", category:"Sloops", location:"l18xh20 ", alt:"Bouquet I" },
+ 
 
   {src:"images/GentleSurf_thumb.webp", full:"images/GentleSurf.webp", title:"Gentle Surf", category:"Sloops", location:"l18xh20", alt:"Gentle Surf" },
   {src:"images/Harbor_thumb.webp", full:"images/Harbor.webp", title:"Harbor", category:"Sloops", location:"l18xh20", alt:"Harbor" },
@@ -59,7 +63,7 @@ const PHOTO_LIST = [
   {src:"images/vangogh1_thumb.webp", full:"images/vangogh1.webp", title:"Vangogh", category:"Schooners", location:"l20xh24", alt:"Vangogh" },
   {src:"images/SummerGarden_I_thumb.webp", full:"images/SummerGarden_I.webp", title:"SummerGarden I", category:"Sloops", location:"l20xh24", alt:"SummerGarden_I"},   
   {src:"images/Umbrellas_thumb.webp", full:"images/Umbrellas.webp", title:"Umbrellas", category:"Ketchs", location:"l18xh20", alt:"Umbrellas" },
-  {src:"images/Bouquet_II_thumb.webp", full:"images/Bouquet_II.webp", title:"Bouquet II", category:"Sloops", location:"l18xh20 ", alt:"Bouquet II" },  
+   
    
  {src:"images/SurfsUp_II_thumb.webp", full:"images/SurfsUp_II.webp", title:"SurfsUp II", category:"Ketchs", location:"l18xh20", alt:"SurfsUp II" },
   {src:"images/SunsetBeach_II_thumb.webp", full:"images/SunsetBeach_II.webp", title:"Sunset Beach II", category:"Ketchs", location:"l18xh20", alt:"Sunset Beach II" },
